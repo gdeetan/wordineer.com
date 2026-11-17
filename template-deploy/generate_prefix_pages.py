@@ -115,7 +115,7 @@ def group_by_type(words):
 def render_breadcrumb_schema(prefix):
     p   = prefix.upper()
     pl  = prefix.lower()
-    url = f'https://wordineer.com/5-letter-words-starting-with-{pl}/'
+    url = f'https://wordineer.com/5-letter-words-starting-with-{pl}'
     return f'''<script type="application/ld+json">
 {{
   "@context": "https://schema.org",
@@ -158,7 +158,7 @@ def render_faq_schema(prefix, word_count, picks):
 def render_meta(prefix, word_count, picks):
     p   = prefix.upper()
     pl  = prefix.lower()
-    url = f'https://wordineer.com/5-letter-words-starting-with-{pl}/'
+    url = f'https://wordineer.com/5-letter-words-starting-with-{pl}'
     bc  = render_breadcrumb_schema(prefix)
     faq = render_faq_schema(prefix, word_count, picks)
     return f'''{bc}
