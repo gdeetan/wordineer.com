@@ -1,4 +1,4 @@
-<!-- build: 2026-12-01T07:39:36Z -->
+<!-- build: 2026-12-01T07:47:07Z -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -151,7 +151,7 @@
 <style>
 /* ── Lottery Number Generator ── */
 .lng-wrap {
-  max-width: 640px;
+  max-width: 760px;
   margin: 0 auto;
   padding: 24px 24px 0;
 }
@@ -167,14 +167,20 @@
   gap: 22px;
 }
 
-/* Ball row */
+/* Ball rows */
 .lng-balls {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+}
+.lng-balls-row {
   display: flex;
   gap: 10px;
   flex-wrap: wrap;
   justify-content: center;
-  min-height: 68px;
   align-items: center;
+  min-height: 68px;
 }
 .lng-ball {
   width: 56px;
@@ -461,15 +467,8 @@
 <div class="lng-wrap">
   <div class="lng-card">
 
-    <!-- Single-set ball display -->
-    <div class="lng-balls" id="lng-balls" aria-live="polite" aria-label="Lottery numbers">
-      <div class="lng-ball ball-low" id="lng-b0">–</div>
-      <div class="lng-ball ball-mid" id="lng-b1">–</div>
-      <div class="lng-ball ball-high" id="lng-b2">–</div>
-      <div class="lng-ball ball-top" id="lng-b3">–</div>
-      <div class="lng-ball ball-low" id="lng-b4">–</div>
-      <div class="lng-ball ball-mid" id="lng-b5">–</div>
-    </div>
+    <!-- Ball rows (rendered by JS) -->
+    <div class="lng-balls" id="lng-balls" aria-live="polite" aria-label="Lottery numbers"></div>
 
     <!-- Controls -->
     <div class="lng-controls">
@@ -547,22 +546,22 @@
 
   <div class="faq-item open">
     <div class="faq-q"><span class="faq-q-text">How are lottery numbers generated?</span><svg class="faq-chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
-    <div class="faq-a"><p>This tool uses the <strong>Fisher-Yates shuffle algorithm</strong> to randomly pick <strong>6 unique numbers from 1 to 49</strong>. Every number has an <strong>equal probability</strong> of appearing, matching the randomness of a physical lottery draw.</p></div>
+    <div class="faq-a"><p>For the lottery tool we use a <strong>Fisher-Yates shuffle</strong> to generate <strong>6 random numbers between 1 and 49</strong> for each draw. Each number has an <strong>equal chance</strong> of being picked.</p></div>
   </div>
 
   <div class="faq-item">
     <div class="faq-q"><span class="faq-q-text">Can I generate multiple sets at once?</span><svg class="faq-chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
-    <div class="faq-a"><p>Yes. Set the <strong>Sets field</strong> to any number from <strong>1–10</strong> to generate multiple lines simultaneously. Each set is independently drawn — <strong>no duplicates within a set</strong>, but the same number can appear across sets.</p></div>
+    <div class="faq-a"><p>Yes. By setting the <strong>Sets field</strong> to any figure between <strong>1 and 10</strong> you can generate multiple lines and have them all drawn at the same time. Each set will be drawn <strong>independently</strong> of the others so there will be <strong>no repeats within any given set</strong> but repeats are possible between sets.</p></div>
   </div>
 
   <div class="faq-item">
     <div class="faq-q"><span class="faq-q-text">Are randomly generated lottery numbers as good as picking my own?</span><svg class="faq-chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
-    <div class="faq-a"><p>Yes — <strong>every combination has an equal probability of winning</strong>. Random picks may actually be slightly better in practice because popular "lucky" numbers lead to <strong>shared jackpots</strong> when they win. Random numbers <strong>reduce the chance of splitting a prize</strong>.</p></div>
+    <div class="faq-a"><p>Yes. It's actually <strong>better to pick random numbers</strong> as many people have "lucky" numbers which they join with others for a <strong>shared jackpot</strong>. The way this tool is set up means you're <strong>less likely to have to split a prize</strong> with others when you do win.</p></div>
   </div>
 
   <div class="faq-item">
     <div class="faq-q"><span class="faq-q-text">What is the 1–49 lottery format?</span><svg class="faq-chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
-    <div class="faq-a"><p>The <strong>6/49 format</strong> (pick 6 from 49) is used by the <strong>UK National Lottery</strong>, <strong>Canada Lotto 6/49</strong>, and many other draws worldwide. You pick 6 numbers and win prizes based on how many match the drawn numbers.</p></div>
+    <div class="faq-a"><p><strong>6/49</strong> is the format for the <strong>UK National Lottery</strong>, <strong>Canada Lotto 6/49</strong>, and many other lotteries around the world. To play you pick <strong>6 numbers</strong> and prizes are awarded based on the number of numbers won in common with the numbers randomly picked from 1 to 49 for the draw.</p></div>
   </div>
 
 </div>
@@ -677,18 +676,23 @@ const WORDINEER_LNG = (() => {
     return 'ball-top';
   }
 
-  function animateBalls(nums) {
-    for (var i = 0; i < PICK; i++) {
-      (function(idx) {
-        var el = document.getElementById('lng-b' + idx);
-        el.classList.remove('is-shown');
-        el.className = 'lng-ball ' + ballClass(nums[idx]);
-        setTimeout(function() {
-          el.textContent = nums[idx];
-          el.classList.add('is-shown');
-        }, 60 * idx + 60);
-      })(i);
-    }
+  function renderBallRows(sets) {
+    var container = document.getElementById('lng-balls');
+    container.innerHTML = '';
+    sets.forEach(function(set, rowIdx) {
+      var row = document.createElement('div');
+      row.className = 'lng-balls-row';
+      set.forEach(function(num, i) {
+        var ball = document.createElement('div');
+        ball.className = 'lng-ball ' + ballClass(num);
+        ball.textContent = num;
+        (function(b, delay) {
+          setTimeout(function() { b.classList.add('is-shown'); }, delay);
+        })(ball, (rowIdx * PICK + i) * 55 + 60);
+        row.appendChild(ball);
+      });
+      container.appendChild(row);
+    });
   }
 
   function generate() {
@@ -701,7 +705,7 @@ const WORDINEER_LNG = (() => {
       lastSets.push(pickSet());
     }
 
-    animateBalls(lastSets[0]);
+    renderBallRows(lastSets);
 
     var setsWrap = document.getElementById('lng-sets-wrap');
     var copyAllBtn = document.getElementById('lng-copy-all-btn');
