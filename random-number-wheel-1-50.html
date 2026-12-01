@@ -1,4 +1,4 @@
-<!-- build: 2026-12-01T05:51:43Z -->
+<!-- build: 2026-12-01T05:56:49Z -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -550,15 +550,15 @@ const WORDINEER_RNW = (() => {
     const sliceAngle = (Math.PI * 2) / COUNT;
     const winnerIdx = Math.floor(Math.random() * COUNT);
     const winnerCenter = winnerIdx * sliceAngle + sliceAngle / 2;
-    const extraSpins = 5 + Math.floor(Math.random() * 3);
+    const extraSpins = 8 + Math.floor(Math.random() * 4);
     const targetAngle = (-Math.PI / 2) - winnerCenter + Math.PI * 2 * extraSpins;
     const startAngleSaved = currentAngle % (Math.PI * 2);
     const totalRotation = targetAngle - startAngleSaved + Math.PI * 2 * Math.floor((targetAngle - startAngleSaved) / (Math.PI * 2) < 0 ? 1 : 0);
 
-    const duration = 3000 + Math.random() * 1000;
+    const duration = 5000 + Math.random() * 2000;
     const startTime = performance.now();
 
-    function easeOut(t) { return 1 - Math.pow(1 - t, 3); }
+    function easeOut(t) { return 1 - Math.pow(1 - t, 5); }
 
     function frame(now) {
       const elapsed = now - startTime;
