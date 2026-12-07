@@ -1,4 +1,4 @@
-<!-- build: 2026-11-14T11:03:57Z -->
+<!-- build: 2026-12-07T03:38:44Z -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -583,49 +583,45 @@
 <!-- /SECTION:more_tools -->
 <div class="explainer">
   <h2>What is a random odd number?</h2>
-  <p>An odd number is any integer that is not divisible by 2. When you divide an odd number by 2 the remainder is always 1 — this is the defining property. The sequence 1, 3, 5, 7, 9… extends infinitely, as does the negative side: −1, −3, −5. This tool picks one at random from whatever range you set, always guaranteeing the result passes the test <code>num % 2 !== 0</code>. If you enter an even boundary, the tool adjusts it automatically.</p>
+  <p>An odd number is any integer that cannot be divided by 2 without a remainder. In other words, an odd number has a <strong>remainder of 1 when divided by 2</strong>. The sequence of odd numbers is infinite: 1, 3, 5, 7, 9… and it continues on in this fashion for negative numbers as well: -1, -3, -5… This tool picks a random number from a given range of numbers of your choice, and guarantees that the chosen number is an odd number (i.e., it satisfies the test <code>num % 2 !== 0</code>). If you set an <strong>even boundary</strong> for the range, this tool will automatically alter the boundary to an odd number.</p>
 
   <h2>Odd numbers and prime numbers</h2>
-  <p>All prime numbers greater than 2 are odd — in fact, 2 is the only even prime. This relationship means random odd number generators are commonly used when exploring primality: you can generate candidates and test them without ever wasting a check on an even number. It also means that when you need a random prime-like candidate for a quick math exercise or algorithm demonstration, starting from an odd number is the correct first step.</p>
+  <p><strong>All prime numbers that are greater than 2 are odd.</strong> So 2 is the only even prime number. Thus, for purposes of <strong>primality testing</strong>, random odd number generators are often used. Also, when making up a random prime-like number for some quick math exercise or program demo, it's useful to start with an odd number.</p>
 
   <h2>Uses in the classroom</h2>
-  <p>Teachers use random odd number generators to drill even/odd recognition, to populate arithmetic problems that must have odd answers, and to demonstrate alternating sequences. Students practicing multiplication by odd numbers benefit from a fresh odd input on every click rather than working through the same list repeatedly. Pool mode ensures every odd number in a range gets used exactly once before any number repeats.</p>
+  <p>Random odd number generators can be used to teach <strong>even/odd recognition</strong>, to fill out problems that need to have an odd answer, and to demonstrate <strong>alternating patterns</strong>. In multiplication-by-odd-numbers practice, a student gets a brand-new, random odd input number with each mouse click, rather than clicking through a long list of numbers. <strong>Pool mode</strong> uses every odd number in a range exactly once before using any number again.</p>
 
   <h2>Pool mode for odd-number sequences</h2>
-  <p>Pool mode builds a shuffled list of every odd number in your range using the Fisher-Yates algorithm, then draws from it one at a time without replacement. When the pool is empty it reshuffles. The progress bar shows how many odd numbers remain. This is useful for game mechanics that cycle through odd values, for classroom activities where each student needs a unique odd number, or for any sequence where coverage matters as much as randomness.</p>
+  <p>Pool mode first creates a list of all the odd numbers within a given range in shuffled order using the <strong>Fisher-Yates shuffle algorithm</strong>. Subsequent numbers are chosen from this list <strong>without replacement</strong>. Once the list is exhausted, it can be reshuffled to create a new list. This can be useful for <strong>game mechanics</strong>, as well as for things like classroom activities in which each student needs to draw a unique odd number. For situations in which <strong>coverage of a range of numbers</strong> is important and truly random numbers are not needed, this mode can be very useful as well.</p>
 </div>
 
 <div class="faq">
   <h2 class="faq-title">Frequently asked questions</h2>
-
-  <details class="faq-item">
-    <summary class="faq-q">What is a random odd number?</summary>
-    <div class="faq-a">An odd number is any integer that is not divisible by 2 — it leaves a remainder of 1 when divided by 2. Examples include 1, 3, 5, 7, 9. This tool generates one at random from any range you choose, always guaranteeing the result is odd.</div>
-  </details>
-
-  <details class="faq-item">
-    <summary class="faq-q">What range can I use?</summary>
-    <div class="faq-a">Any range. Enter your preferred minimum and maximum in the input fields. The tool enforces odd output automatically — if you enter an even minimum it rounds up to the next odd number, and if you enter an even maximum it rounds down to the previous odd number.</div>
-  </details>
-
-  <details class="faq-item">
-    <summary class="faq-q">What is pool mode for odd numbers?</summary>
-    <div class="faq-a">Pool mode picks each odd number in your range exactly once, like drawing from a hat without replacement. Once every odd number in the range has been drawn, the pool reshuffles automatically. This is ideal for any situation where you need no-repeat draws from a set of odd numbers.</div>
-  </details>
-
-  <details class="faq-item">
-    <summary class="faq-q">What are odd numbers used for in math?</summary>
-    <div class="faq-a">Odd numbers appear throughout mathematics: alternating sequences (1, 3, 5, 7…) form arithmetic progressions with a common difference of 2, modular arithmetic identifies odd numbers by a remainder of 1 when divided by 2, almost all prime numbers are odd (2 is the only even prime), and sports tournaments use odd seedings to avoid first-round byes in single-elimination brackets.</div>
-  </details>
+  <div class="faq-item open">
+    <div class="faq-q"><span class="faq-q-text">What is a random odd number?</span><svg class="faq-chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+    <div class="faq-a"><p>An odd number is any integer that is not divisible by 2 — it leaves a remainder of 1 when divided by 2. Examples include 1, 3, 5, 7, 9. This tool generates one at random from any range you choose, always guaranteeing the result is odd.</p></div>
+  </div>
+  <div class="faq-item">
+    <div class="faq-q"><span class="faq-q-text">What range can I use?</span><svg class="faq-chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+    <div class="faq-a"><p>Any range. Enter your preferred minimum and maximum in the input fields. The tool enforces odd output automatically — if you enter an even minimum it rounds up to the next odd number, and if you enter an even maximum it rounds down to the previous odd number.</p></div>
+  </div>
+  <div class="faq-item">
+    <div class="faq-q"><span class="faq-q-text">What is pool mode for odd numbers?</span><svg class="faq-chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+    <div class="faq-a"><p>Pool mode picks each odd number in your range exactly once, like drawing from a hat without replacement. Once every odd number in the range has been drawn, the pool reshuffles automatically. This is ideal for any situation where you need no-repeat draws from a set of odd numbers.</p></div>
+  </div>
+  <div class="faq-item">
+    <div class="faq-q"><span class="faq-q-text">What are odd numbers used for in math?</span><svg class="faq-chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+    <div class="faq-a"><p>Odd numbers appear throughout mathematics: alternating sequences (1, 3, 5, 7…) form arithmetic progressions with a common difference of 2, modular arithmetic identifies odd numbers by a remainder of 1 when divided by 2, almost all prime numbers are odd (2 is the only even prime), and sports tournaments use odd seedings to avoid first-round byes in single-elimination brackets.</p></div>
+  </div>
 </div>
 
 <div>
   <h2 class="section-title" style="margin-bottom:14px">Who uses this tool</h2>
   <div class="uc-grid">
-    <div class="uc"><div class="uc-title">Students learning even/odd</div><div class="uc-body">See odd numbers generated in real time and practice the rule that dividing by 2 always leaves a remainder of 1. Pool mode cycles through every odd number in a range without repeats.</div></div>
-    <div class="uc"><div class="uc-title">Developers testing mod-2 logic</div><div class="uc-body">Quickly generate odd test inputs for functions that depend on <code>num % 2 !== 0</code>, parity checks, or algorithms that branch on odd values — no test fixtures needed.</div></div>
-    <div class="uc"><div class="uc-title">Teachers</div><div class="uc-body">Populate arithmetic problems requiring odd answers, demonstrate alternating sequences live in class, or assign odd-numbered problems to students using pool mode for fair distribution.</div></div>
-    <div class="uc"><div class="uc-title">Game players</div><div class="uc-body">Many games use odd-number mechanics for scoring, dice results, or turn order. Generate a fair random odd number instantly for any rule that requires one.</div></div>
+    <div class="uc"><div class="uc-title">Students learning even/odd</div><div class="uc-body">Odd numbers can be generated on the fly. See how dividing by 2 always leaves a remainder of 1. Pool mode can cycle through all the odd numbers in a range without repeating any of them.</div></div>
+    <div class="uc"><div class="uc-title">Developers testing mod-2 logic</div><div class="uc-body">Instantly produce the required odd numbers to test out code which uses <code>num % 2 !== 0</code> in functions (e.g. parity checks) or which branches off in different ways for odd numbers.</div></div>
+    <div class="uc"><div class="uc-title">Teachers</div><div class="uc-body">Populate a set of arithmetic problems with odd answers to have students demonstrate an alternating sequence of numbers or assign them the odd-numbered problems from a pool.</div></div>
+    <div class="uc"><div class="uc-title">Game players</div><div class="uc-body">Many games use odd-number mechanics such as scoring, dice rolls, or player order. Use a random number generator to instantly and fairly generate random odd numbers when needed by game rules.</div></div>
   </div>
 </div>
 
@@ -886,16 +882,6 @@ const WORDINEER_RON = (() => {
     document.addEventListener('keydown', function(e) {
       if (['INPUT','SELECT','TEXTAREA','BUTTON'].includes(e.target.tagName)) return;
       if (e.code === 'Space' || e.code === 'Enter') { e.preventDefault(); generate(); }
-    });
-
-    document.querySelectorAll('.faq-item summary').forEach(function(s) {
-      s.addEventListener('click', function(e) {
-        e.preventDefault();
-        var item = s.closest('.faq-item');
-        var wasOpen = item.hasAttribute('open');
-        document.querySelectorAll('.faq-item[open]').forEach(function(i) { i.removeAttribute('open'); });
-        if (!wasOpen) item.setAttribute('open', '');
-      });
     });
   }
 
