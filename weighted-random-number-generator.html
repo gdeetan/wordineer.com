@@ -1,4 +1,4 @@
-<!-- build: 2026-11-14T11:03:57Z -->
+<!-- build: 2026-12-07T02:27:37Z -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -376,35 +376,35 @@
 <!-- /SECTION:more_tools -->
 <div class="explainer">
   <h2>How weighted random selection works</h2>
-  <p>A weighted random generator assigns each option a relative probability proportional to its weight. If you have three options with weights 1, 2, and 3, their probabilities are 1/6 ≈ 16.7%, 2/6 ≈ 33.3%, and 3/6 = 50%. The implementation uses a cumulative weight array — a random number from 0 to the total weight is drawn, then mapped to the option whose range it falls in. This is the standard weighted random algorithm used in game engines, A/B testing frameworks, and recommendation systems.</p>
+  <p>The <a href="/random-number-generator">standard random generator</a> treats all options with <strong>equal weight</strong>, so each number will have a relatively equal chance to appear. So, for example, if you're selecting from a pool of three, every option has a <strong>1-in-3 chance</strong> of being selected. A <strong>weighted random number generator</strong> is different in that it allows users to favor predetermined options. For each option, you can assign a number, and the <strong>higher the number, the more often that option will be selected</strong>. For example an option with a weight of 1 might be selected on average once when an option with a weight of 3 is selected three times. The option with the lowest weight still has a chance to be selected, just a lower one than the other options. A good example of this is a raffle where you buy tickets. The more tickets you have, the more chance your name will be selected. However, someone with only one ticket still has a chance to win.</p>
   <h2>Use cases</h2>
-  <p>Game designers use weighted tables to define item drop rates — a common sword might have weight 50 while a legendary weapon has weight 1. Probability teachers use it to demonstrate non-uniform distributions. HR teams use it for weighted candidate selection simulations. Icebreaker facilitators assign weights to activities based on group interest. Any situation where not all outcomes should be equally likely — but should still be random — is a weighted random problem.</p>
+  <p>One practical application of this tool is determining the <strong>probability of loot drops in a game</strong>. The weights (more specifically, the probability) for these drops are typically set up by the game developer during the programming of the game. For example, a basic health potion might have a weight of 95 and a legendary sword a weight of 1. As such, basic health potions will appear more often than rare items such as the legendary sword. Web developers can use this tool for <strong>A/B testing</strong>, but not as a traditional 50/50 split test. For example, 60% of visitors could be sent to version A of a landing page, 30% to version B, and 10% to version C. It could also be used for some fun events, like a <strong>team-building activity</strong> to pick an icebreaker game. It allows you to control the likelihood of one result over another, and that result is determined by the probability that you set for each option.</p>
   <h2>Tips for setting weights</h2>
-  <p>Weights are relative, not absolute percentages — only the ratios between them matter. Weight 10 vs. weight 5 is the same as weight 2 vs. weight 1 (one is twice as likely as the other). Use small integers for simplicity: weight 3 for "likely," weight 2 for "possible," weight 1 for "rare." The probability bars next to each option update in real time as you adjust weights, so you can see exactly what percentage each option represents before you pick.</p>
+  <p>The number of times an option will appear in a simulation is controlled by the <strong>number in the number field</strong> for that option. The higher the number, the higher the probability that a specific option will emerge. This means you can update the odds for an option by updating the number in the number field for that option. For example, if you have set up 3 options with weights of 1 for the first two options and 2 for the third option, the 3 <strong>probability bars</strong> will show 25%, 25% and 50%. You can then increase or decrease the number for each option to get the odds just right. It is best to start with very <strong>small whole numbers</strong>, and then increase from there. The number in the number field can also be a <strong>decimal</strong>, allowing for very fine control of the odds for each option.</p>
 </div>
 
 <div class="faq">
   <h2 class="faq-title">Frequently asked questions</h2>
 
-  <details class="faq-item">
-    <summary class="faq-q">What is a weighted random generator?</summary>
-    <div class="faq-a">A weighted random generator picks options with probabilities proportional to their assigned weights. An option with weight 3 is three times more likely to be chosen than an option with weight 1. This lets you simulate non-uniform probability distributions — where not all outcomes are equally likely — while still producing random results each time.</div>
-  </details>
+  <div class="faq-item open">
+    <div class="faq-q"><span class="faq-q-text">What is a weighted random generator?</span><svg class="faq-chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+    <div class="faq-a"><p>A weighted random generator picks options with probabilities proportional to their assigned weights. An option with weight 3 is three times more likely to be chosen than an option with weight 1. This lets you simulate non-uniform probability — where not all outcomes are equally likely — while still producing random results each time.</p></div>
+  </div>
 
-  <details class="faq-item">
-    <summary class="faq-q">How do weights work?</summary>
-    <div class="faq-a">The total weight is calculated by summing all individual weights. Each option's probability equals its weight divided by the total. For example, three options with weights 1, 2, and 3 have a total weight of 6, giving probabilities of 1/6 ≈ 16.7%, 2/6 ≈ 33.3%, and 3/6 = 50%. The probability bars next to each option update in real time as you adjust weights so you can see the exact breakdown before picking.</div>
-  </details>
+  <div class="faq-item">
+    <div class="faq-q"><span class="faq-q-text">How do weights work?</span><svg class="faq-chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+    <div class="faq-a"><p>All the weights are added together to get a total. Each option's probability is its weight divided by that total. For example, three options with weights 1, 2, and 3 add up to 6, giving probabilities of 16.7%, 33.3%, and 50%. The probability bars next to each option update in real time as you adjust weights so you can see the exact breakdown before picking.</p></div>
+  </div>
 
-  <details class="faq-item">
-    <summary class="faq-q">What can I use this for?</summary>
-    <div class="faq-a">Common uses include game design (defining loot tables and item drop rates), probability demonstrations in classrooms, unequal raffle draws where premium ticket holders have higher weight, A/B test simulation, and icebreaker activities where popular options have higher weights. Any situation where not all outcomes should be equally likely — but should still be random — is a weighted random problem.</div>
-  </details>
+  <div class="faq-item">
+    <div class="faq-q"><span class="faq-q-text">What can I use this for?</span><svg class="faq-chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+    <div class="faq-a"><p>Common uses include game design (loot tables and item drop rates), probability demonstrations in classrooms, unequal raffle draws where some tickets carry more weight, A/B test simulation, and team icebreakers where popular activities get a higher weight. Any situation where outcomes shouldn't all be equal but should still be random is a weighted random problem.</p></div>
+  </div>
 
-  <details class="faq-item">
-    <summary class="faq-q">Can I name the options?</summary>
-    <div class="faq-a">Yes. You can enter any label for each option — a name, an item, an outcome, or any text. Each option also gets a weight from 1 to 99. The generator supports up to 10 options at once. You can add or remove options at any time, and the probability bars update instantly to reflect your current weights.</div>
-  </details>
+  <div class="faq-item">
+    <div class="faq-q"><span class="faq-q-text">Can I name the options?</span><svg class="faq-chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+    <div class="faq-a"><p>Yes. You can enter any label for each option — a name, an item, an outcome, or any text. Each option gets a weight from 1 to 99. The generator supports up to 10 options at once. You can add or remove options at any time, and the probability bars update instantly to reflect your current weights.</p></div>
+  </div>
 </div>
 
 <div>
@@ -638,15 +638,6 @@ const WORDINEER_WRG = (() => {
       if (e.code === 'Space' || e.code === 'Enter') { e.preventDefault(); pick(); }
     });
 
-    document.querySelectorAll('.faq-item summary').forEach(function(s) {
-      s.addEventListener('click', function(e) {
-        e.preventDefault();
-        const item = s.closest('.faq-item');
-        const wasOpen = item.hasAttribute('open');
-        document.querySelectorAll('.faq-item[open]').forEach(function(i) { i.removeAttribute('open'); });
-        if (!wasOpen) item.setAttribute('open', '');
-      });
-    });
   }
 
   return { init: init };
