@@ -1,4 +1,4 @@
-<!-- build: 2026-11-14T11:03:56Z -->
+<!-- build: 2026-12-14T02:39:50Z -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -452,46 +452,46 @@
   </div>
 <!-- /SECTION:more_tools -->
 <div class="explainer">
-  <h2>What does 1,000 coin flips tell you?</h2>
-  <p>One thousand flips is where the Law of Large Numbers becomes impossible to ignore. With 10 flips, a result of 70% heads might seem suspicious; with 100 flips, you're reliably within 10% of 50%; but at 1,000 flips, your result almost always settles within 3–4% of exactly 50%. The convergence is visually striking — run this tool a few times and you'll notice the percentage barely moves between runs. This is the clearest demonstration of why probability predictions grow more reliable with larger samples.</p>
+  <h2>What do 1,000 coin flips tell you?</h2>
+  <p>When we perform <strong>1,000 experiments</strong>, we see that the result is extremely close to what we would predict, and this closeness persists from one run to the next. Indeed, if we perform the experiment many times with different seeds, the outcome is so close every time that it appears stable. When we do this experiment only <strong>10 times</strong>, we might think 70% heads was just unlucky; when we do it <strong>100 times</strong>, we can say it's highly unlikely to see more than 10% deviation from 50% heads; and when we do <strong>1,000 experiments</strong>, it's essentially certain that the result will be within <strong>3–4% of 50% heads</strong>. This would be the behavior predicted by the <strong>Law of Large Numbers</strong>: the more experiments we do, the closer we expect the outcome to be to what we predicted based on probability.</p>
 
   <h2>How to read the streak analysis</h2>
-  <p>After each run, the streak panel shows the longest consecutive heads run and the longest consecutive tails run. At 1,000 flips, a streak of 10 or more is expected in over 99% of runs — it is virtually guaranteed. A streak of 13 appears in roughly half of all 1,000-flip sequences. This is one of the most counterintuitive findings in probability: the larger your sample, the longer the streaks you should expect, even though the overall percentage stays near 50%. If you see a streak of 10 or 11, that's not a sign of a biased coin — it's exactly what mathematics predicts.</p>
+  <p>After each run, the streak panel displays the length of the longest sequence of heads and the longest sequence of tails. At 1,000 simulated flips, a run of <strong>10 or more</strong> of either will occur <strong>more than 99% of the time</strong> (it is virtually guaranteed!). And yet runs of <strong>13 of the same</strong> will occur roughly <strong>half of the time</strong> at 1,000 flips! The bigger the number of trials you perform, the longer the streaks you are likely to get, an apparently counterintuitive result since the probability of getting heads or tails is still almost exactly <strong>50%</strong>!</p>
 
   <h2>Expected deviation at 1,000 flips</h2>
-  <p>With 1,000 flips, the expected deviation follows a binomial distribution with standard deviation σ = √(1000 × 0.5 × 0.5) ≈ 15.8. In practice: getting 484–516 heads is within 1 standard deviation (68% of runs), getting 468–532 heads is within 2 standard deviations (95% of runs), and landing outside the 468–532 range is statistically notable and occurs only about 5% of the time. The summary line after each run tells you whether your result was "very close to 50/50," "within normal range," or a "notable deviation."</p>
+  <p>For example, for 1,000 tosses of a fair coin, the <strong>binomial distribution</strong> with parameters 1000 and p = 0.5 has <strong>standard deviation σ = √(1000 × 0.5 × 0.5) ≈ 15.8</strong>. You should not be surprised to see: between <strong>484 and 516 heads 68%</strong> of the time, between <strong>468 and 532 heads 95%</strong> of the time; more than 532 heads 5% of the time, and less than 468 heads only 5% of the time! There's a small label at the bottom of each run with some words to describe what's going on (normal, 50/50, notable).</p>
 
   <h2>Classroom uses</h2>
-  <p>At 1,000 flips, classroom demonstrations become powerfully convincing. For a Law of Large Numbers lesson, have each student run one trial — all results will cluster tightly around 50%, making the theorem concrete rather than abstract. For a streak analysis lesson, ask students to predict the longest streak before running and compare to the actual result — nearly everyone underestimates. For a standard deviation exercise, collect all students' heads counts and calculate the mean and spread; with 1,000-flip data, the measured SD will closely match the theoretical σ ≈ 15.8 with even a small class. The density of the chip grid also gives a vivid visual sense of how H and T interleave in a truly random sequence.</p>
+  <p><strong>1,000 is the number of trials</strong> to make each classroom demonstration convincing. For example, using the <strong>Law of Large Numbers</strong>, have each student perform one trial and observe that their result will be very close to 50%. This makes the Law of Large Numbers concrete for them. The other two activities that I mentioned would give students an interesting perspective on probability. The first one is to ask each student to predict the <strong>longest string of identical tosses</strong> and then do the experiment. Most students underestimate. The second is to have each student run 1,000 coin-toss trials, calculate the <strong>standard deviation</strong> of the fraction of heads, divide by the known standard deviation, and observe that it is close, even in a class with only a few students. It's also interesting to see how the tails and heads are intermixed due to the density of the <strong>square grid</strong> used to lay out the chips. Want fewer flips? Try <a href="/flip-a-coin-100-times">100 flips</a> or <a href="/flip-a-coin-10-times">10 flips</a>.</p>
 </div>
 
 <div class="faq">
   <h2 class="faq-title">Frequently asked questions</h2>
 
-  <details class="faq-item">
-    <summary class="faq-q">How close to 50/50 should 1,000 coin flips be?</summary>
-    <div class="faq-a">With 1,000 fair coin flips, the standard deviation is √(1000×0.5×0.5) ≈ 15.8. Roughly 68% of runs land between 484 and 516 heads (within 1 SD). About 95% of runs land between 468 and 532 heads (within 2 SD). Results outside that range are statistically notable. At this scale, the Law of Large Numbers is clearly visible — the percentage almost always stays within 3–4% of 50%.</div>
-  </details>
+  <div class="faq-item open">
+    <div class="faq-q"><span class="faq-q-text">How close to 50/50 should 1,000 coin flips be?</span><svg class="faq-chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+    <div class="faq-a"><p>With 1,000 fair coin flips, the standard deviation is <strong>√(1000×0.5×0.5) ≈ 15.8</strong>. Roughly <strong>68% of runs</strong> land between 484 and 516 heads (within 1 SD). About <strong>95% of runs</strong> land between 468 and 532 heads (within 2 SD). Results outside that range are statistically notable. At this scale, the <strong>Law of Large Numbers</strong> is clearly visible — the percentage almost always stays within <strong>3–4% of 50%</strong>.</p></div>
+  </div>
 
-  <details class="faq-item">
-    <summary class="faq-q">What is the longest streak you can expect in 1,000 flips?</summary>
-    <div class="faq-a">In 1,000 fair coin flips, a streak of 10 or more (all heads or all tails) occurs in virtually every run — the probability exceeds 99%. A streak of 13 or more appears in roughly 50% of runs. This illustrates why "suspicious" long patterns appear constantly in large random samples — they are mathematically inevitable, not evidence of bias.</div>
-  </details>
+  <div class="faq-item">
+    <div class="faq-q"><span class="faq-q-text">What is the longest streak you can expect in 1,000 flips?</span><svg class="faq-chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+    <div class="faq-a"><p>In 1,000 fair coin flips, a streak of <strong>10 or more</strong> (all heads or all tails) occurs in virtually every run — the probability exceeds <strong>99%</strong>. A streak of <strong>13 or more</strong> appears in roughly <strong>50% of runs</strong>. This illustrates why "suspicious" long patterns appear constantly in large random samples — they are mathematically inevitable, not evidence of bias.</p></div>
+  </div>
 
-  <details class="faq-item">
-    <summary class="faq-q">What does the Law of Large Numbers mean?</summary>
-    <div class="faq-a">The Law of Large Numbers states that as you increase the number of trials, the observed proportion converges toward the true probability. With 10 flips you might see 30% heads; with 100 flips you're more likely near 50%; with 1,000 flips — where this tool operates — the result reliably lands within 3–4% of 50% on virtually every run. The convergence becomes visually obvious at this scale.</div>
-  </details>
+  <div class="faq-item">
+    <div class="faq-q"><span class="faq-q-text">What does the Law of Large Numbers mean?</span><svg class="faq-chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+    <div class="faq-a"><p>The <strong>Law of Large Numbers</strong> states that as you increase the number of trials, the observed proportion converges toward the true probability. With <strong>10 flips</strong> you might see 30% heads; with <strong>100 flips</strong> you're more likely near 50%; with <strong>1,000 flips</strong> the result reliably lands within <strong>3–4% of 50%</strong> on virtually every run. The convergence becomes visually obvious at this scale.</p></div>
+  </div>
 
-  <details class="faq-item">
-    <summary class="faq-q">Is this coin flip truly random?</summary>
-    <div class="faq-a">This tool uses JavaScript's Math.random(), which is a pseudo-random number generator seeded by your browser's entropy source. It is not cryptographically secure, but it is more than sufficient for probability demonstrations, statistics homework, and classroom exercises. Each flip is an independent 50/50 event with no memory of previous results.</div>
-  </details>
+  <div class="faq-item">
+    <div class="faq-q"><span class="faq-q-text">Is this coin flip truly random?</span><svg class="faq-chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+    <div class="faq-a"><p>This tool uses JavaScript's <strong>Math.random()</strong>, which is a pseudo-random number generator seeded by your browser's entropy source. It is not cryptographically secure, but it is more than sufficient for probability demonstrations, statistics homework, and classroom exercises. Each flip is an <strong>independent 50/50 event</strong> with no memory of previous results.</p></div>
+  </div>
 
-  <details class="faq-item">
-    <summary class="faq-q">How do I flip fewer times?</summary>
-    <div class="faq-a">For 100 flips with full statistics and a grid, try our <a href="/flip-a-coin-100-times">Flip a Coin 100 Times</a> tool. For 10 flips with a coin-by-coin grid, use our <a href="/flip-a-coin-10-times">Flip a Coin 10 Times</a> tool. All tools are free and require no sign-up.</div>
-  </details>
+  <div class="faq-item">
+    <div class="faq-q"><span class="faq-q-text">How do I flip fewer times?</span><svg class="faq-chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+    <div class="faq-a"><p>For 100 flips with full statistics and a grid, try our <a href="/flip-a-coin-100-times">Flip a Coin 100 Times</a> tool. For 10 flips with a coin-by-coin grid, use our <a href="/flip-a-coin-10-times">Flip a Coin 10 Times</a> tool. All tools are free and require no sign-up.</p></div>
+  </div>
 </div>
 
 <div>
@@ -746,15 +746,6 @@ const WORDINEER_CF1000 = (() => {
       if (e.code === 'Space' || e.code === 'Enter') { e.preventDefault(); runFlips(); }
     });
 
-    document.querySelectorAll('.faq-item summary').forEach(s => {
-      s.addEventListener('click', e => {
-        e.preventDefault();
-        const item = s.closest('.faq-item');
-        const wasOpen = item.hasAttribute('open');
-        document.querySelectorAll('.faq-item[open]').forEach(i => i.removeAttribute('open'));
-        if (!wasOpen) item.setAttribute('open', '');
-      });
-    });
   }
 
   return { init };
