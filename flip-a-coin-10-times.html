@@ -1,4 +1,4 @@
-<!-- build: 2026-11-14T11:03:56Z -->
+<!-- build: 2026-12-14T04:00:42Z -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -433,45 +433,45 @@
 <!-- /SECTION:more_tools -->
 <div class="explainer">
   <h2>Why flip a coin 10 times?</h2>
-  <p>Ten flips is the sweet spot for probability demonstrations. It's small enough to complete in seconds, but large enough to show meaningful variation — you might get 3 heads or 8 heads, and both outcomes reveal something real about randomness. Classroom teachers use 10-flip trials to introduce binomial distributions before diving into formulas. Decision-makers use a best-of-10 approach when a single coin flip feels too arbitrary. And for statistics homework, ten flips gives you a manageable dataset to record, tally, and compare against expected values.</p>
+  <p><strong>10 coin flips</strong> are just right — not too many to get bored with and do forever, but enough so you can see that you might get any number of heads (3, 4, 5, …8!). I like to have students collect the data and then do some <strong>tally marks</strong> to see how close the results were to what we expect. Also, many people act as if the outcome of some event is significant when it happens, but if it happened only one time, then it would probably not be thought to be that significant (<strong>best two out of three</strong>, best three out of five, best five out of ten, and so on).</p>
 
   <h2>Streak tracker and the Gambler's Fallacy</h2>
-  <p>After every flip, this tool calculates the longest consecutive heads streak and the longest consecutive tails streak in that run. When either streak reaches 5 or more, a note appears reminding you of the Gambler's Fallacy — the common but mistaken belief that a long streak makes the opposite outcome "due." In reality, each flip is a completely independent 50/50 event. The coin has no memory of previous flips. A run of 5 heads does not increase the probability of tails on flip 6 — it's still exactly 50%. Seeing this in a live tool makes the concept stick far better than reading about it.</p>
+  <p>As you keep flipping the coin, this tool keeps track of the <strong>longest tail streak</strong> and <strong>head streak</strong>. When one of these streaks reaches 5, it posts a note about the <strong>Gambler's Fallacy</strong>. Many people mistakenly believe that after a run of many heads, a tail is more likely because the law of averages wants a tail to "even things out." Neither of these beliefs is true. <strong>The coin doesn't remember what happened the last time it was flipped</strong>, and the probability of tails given that the last 4 flips were heads is still <strong>50%</strong>! The only time the law of averages actually gives you a better than 50% probability of what you think will happen "next" is if you've seen five or more of the same outcome, and even then it doesn't keep you out of trouble. Seeing this happen a few times really does make the concept of the <strong>Gambler's Fallacy</strong> more memorable.</p>
 
   <h2>Classroom and probability uses</h2>
-  <p>Statistics teachers use repeated 10-flip trials to demonstrate the law of large numbers in action. When a single student runs one trial they might get 7 heads — but when the whole class pools their results, the combined percentage converges toward 50%. This tool makes that demonstration instant and repeatable. The session stats panel accumulates totals across multiple runs so students can watch the percentage home in on 50% as the sample size grows. Copy-paste the sequence into a shared spreadsheet and each student contributes a row of real experimental data in under a minute.</p>
+  <p>To demonstrate the <strong>law of large numbers</strong> in action, I give my students a 10-flip repeated experiment, and when one student performs one trial, they get 7 heads. But when I put the results from the whole class together and look at the percentage, it <strong>averages out to be close to 50%</strong>! This would be instant and could be repeated if I wanted. I can also easily <strong>copy and paste the data into a shared spreadsheet</strong> so each student can see that the stats panel for the repeated experiment averages toward 50% as more data is collected. Want more flips? Try our <a href="/flip-a-coin-100-times">100-flip tool</a> or our <a href="/flip-a-coin-1000-times">1,000-flip simulator</a>.</p>
 
   <h2>How to copy and export results</h2>
-  <p>Click "Copy results" after any flip to copy the full sequence to your clipboard in a format ready to paste: for example, <em>10 flips: HHTHTTHHHT — 6 heads, 4 tails</em>. Paste it into Google Sheets, Excel, a homework document, or a chat message. For multi-run analysis, the session totals panel at the bottom of the tool keeps a running count of all heads and tails across every flip in your current session, along with the overall percentage — no manual tallying needed.</p>
+  <p>Each time you trigger a new coin flip, you'll see the updated results displayed above, with the ability to <strong>copy results directly to the clipboard</strong> (useful for copying to <strong>Google Sheets</strong>, Excel, in a homework document, in a chat, etc.). The results will be in the format of 10 coin flips: <em>HHTHTTHHHT</em> (meaning the first 6 flips were Heads and the last 4 were Tails). If you run <strong>multiple coin flips in a row</strong>, the stats at the bottom of the page will keep a <strong>running total</strong> of how many Heads and Tails you've gotten, along with a percentage breakdown — no need to do any math!</p>
 </div>
 
 <div class="faq">
   <h2 class="faq-title">Frequently asked questions</h2>
 
-  <details class="faq-item">
-    <summary class="faq-q">What does "flip a coin 10 times" show about probability?</summary>
-    <div class="faq-a">Flipping a coin 10 times is a classic probability demonstration. Each flip is an independent 50/50 event, so over many 10-flip trials the average heads count should approach 5. But in any single trial you might see 3 heads or 8 heads — that natural variance is the point. Run this tool repeatedly and watch the session percentage converge toward 50% as your sample size grows.</div>
-  </details>
+  <div class="faq-item open">
+    <div class="faq-q"><span class="faq-q-text">What does "flip a coin 10 times" show about probability?</span><svg class="faq-chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+    <div class="faq-a"><p>Flipping a coin 10 times is a classic probability demonstration. Each flip is an <strong>independent 50/50 event</strong>, so over many 10-flip trials the average heads count should approach <strong>5</strong>. But in any single trial you might see <strong>3 heads or 8 heads</strong> — that natural variance is the point. Run this tool repeatedly and watch the session percentage converge toward <strong>50%</strong> as your sample size grows.</p></div>
+  </div>
 
-  <details class="faq-item">
-    <summary class="faq-q">What is the most common heads/tails split in 10 flips?</summary>
-    <div class="faq-a">The most likely single outcome is exactly 5 heads and 5 tails, which happens about 24.6% of the time by the binomial distribution. A 4-6 or 6-4 split is nearly as common (each ~20.5%). An extreme result like all 10 heads or all 10 tails has only a 1-in-1024 chance — rare, but entirely possible. Keep flipping and you'll eventually see it.</div>
-  </details>
+  <div class="faq-item">
+    <div class="faq-q"><span class="faq-q-text">What is the most common heads/tails split in 10 flips?</span><svg class="faq-chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+    <div class="faq-a"><p>The most likely single outcome is exactly <strong>5 heads and 5 tails</strong>, which happens about <strong>24.6% of the time</strong>. A 4-6 or 6-4 split is nearly as common (each ~20.5%). An extreme result like all 10 heads or all 10 tails has only a <strong>1-in-1024 chance</strong> — rare, but entirely possible. Keep flipping and you'll eventually see it.</p></div>
+  </div>
 
-  <details class="faq-item">
-    <summary class="faq-q">What is the Gambler's Fallacy?</summary>
-    <div class="faq-a">The Gambler's Fallacy is the mistaken belief that past random events influence future ones. If you flip heads five times in a row, it can feel like tails is "due" — but each flip is completely independent. The coin has no memory. The probability of heads on the next flip is always exactly 50%, no matter what came before. This tool shows a reminder when a streak of 5 or more appears to illustrate this live.</div>
-  </details>
+  <div class="faq-item">
+    <div class="faq-q"><span class="faq-q-text">What is the Gambler's Fallacy?</span><svg class="faq-chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+    <div class="faq-a"><p>The <strong>Gambler's Fallacy</strong> is the mistaken belief that past random events influence future ones. If you flip heads five times in a row, it can feel like tails is "due" — but each flip is completely independent. <strong>The coin has no memory.</strong> The probability of heads on the next flip is always exactly <strong>50%</strong>, no matter what came before. This tool shows a reminder when a streak of <strong>5 or more</strong> appears to illustrate this live.</p></div>
+  </div>
 
-  <details class="faq-item">
-    <summary class="faq-q">Can I flip more than 10 times?</summary>
-    <div class="faq-a">Yes. For 100 flips at once with full statistics, try our <a href="/flip-a-coin-100-times">Flip a Coin 100 Times</a> tool. For a single interactive flip with running history and stats, use the <a href="/coin-flip">Coin Flip</a> tool. All tools are free and require no sign-up.</div>
-  </details>
+  <div class="faq-item">
+    <div class="faq-q"><span class="faq-q-text">Can I flip more than 10 times?</span><svg class="faq-chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+    <div class="faq-a"><p>Yes. For <strong>100 flips</strong> at once with full statistics, try our <a href="/flip-a-coin-100-times"><strong>Flip a Coin 100 Times</strong></a> tool. For <strong>1,000 flips</strong> with streak analysis and standard deviation stats, try our <a href="/flip-a-coin-1000-times"><strong>Flip a Coin 1000 Times</strong></a> tool. All tools are <strong>free</strong> and require no sign-up.</p></div>
+  </div>
 
-  <details class="faq-item">
-    <summary class="faq-q">How do I export the results for my homework?</summary>
-    <div class="faq-a">After flipping, click "Copy results" to copy the full sequence (e.g. <em>10 flips: HHTHTTHHHT — 6 heads, 4 tails</em>) to your clipboard. Paste it directly into a spreadsheet, document, or stats software. The session stats panel also shows cumulative totals across multiple runs so you can track your experiment without any manual counting.</div>
-  </details>
+  <div class="faq-item">
+    <div class="faq-q"><span class="faq-q-text">How do I export the results for my homework?</span><svg class="faq-chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+    <div class="faq-a"><p>After flipping, click <strong>"Copy results"</strong> to copy the full sequence (e.g. <em>10 flips: HHTHTTHHHT — 6 heads, 4 tails</em>) to your clipboard. Paste it directly into <strong>Google Sheets</strong>, Excel, a homework document, or a chat. The session stats panel also shows <strong>cumulative totals</strong> across multiple runs so you can track your experiment without any manual counting.</p></div>
+  </div>
 </div>
 
 <div>
@@ -710,15 +710,6 @@ const WORDINEER_CF10 = (() => {
       if (e.code === 'Space' || e.code === 'Enter') { e.preventDefault(); flipAll(); }
     });
 
-    document.querySelectorAll('.faq-item summary').forEach(function(s) {
-      s.addEventListener('click', function(e) {
-        e.preventDefault();
-        const item = s.closest('.faq-item');
-        const wasOpen = item.hasAttribute('open');
-        document.querySelectorAll('.faq-item[open]').forEach(function(i) { i.removeAttribute('open'); });
-        if (!wasOpen) item.setAttribute('open', '');
-      });
-    });
   }
 
   return { init: init };
