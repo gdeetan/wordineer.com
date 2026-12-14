@@ -1,4 +1,4 @@
-<!-- build: 2026-11-14T11:03:56Z -->
+<!-- build: 2026-12-14T03:12:12Z -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -454,54 +454,54 @@
 <!-- /SECTION:more_tools -->
 <div class="explainer">
   <h2>What does 100 coin flips tell you?</h2>
-  <p>One hundred flips is where probability starts to feel real. With just 10 flips, a 7-heads result seems surprising — but with 100 flips, the Law of Large Numbers kicks in and your results reliably converge toward 50/50. Mathematically, the standard deviation of a 100-flip run is exactly 5, which means roughly two-thirds of all runs will land between 45 and 55 heads. Running this tool a few times lets you observe this distribution firsthand. If you pool 30 students' results in a classroom, the combined percentage will be remarkably close to 50% — a live demonstration of the central limit theorem without a single formula.</p>
+  <p>One hundred coin flips is where the probability starts to feel closer to <strong>50/50</strong>, since there's more randomness to the result. With <strong>10 coin tosses</strong>, 7 heads might be considered unlucky because it is somewhat below expectations. As the number of tosses increases and approaches <strong>100</strong>, the <strong>Law of Large Numbers</strong> says we should expect our results to be closer and closer to 50%. Beyond actual results, there is a mathematical result — the <strong>standard deviation</strong> of the number of heads in a sequence of 100 tosses of a fair coin has an expected value of <strong>5</strong>. So about <strong>2/3 of runs</strong> will fall between <strong>45 and 55 heads</strong>. With this tool, you can see that the <strong>binomial distribution</strong> isn't a curve. If you do 30 runs (getting different results each time) and average them, you get a result surprisingly close to 50%! That's the <strong>central limit theorem</strong> in action.</p>
 
   <h2>How to read the streak analysis</h2>
-  <p>After each run, the streak panel shows the longest consecutive heads run and the longest consecutive tails run. Most people expect long streaks to be rare — but in 100 fair flips, a streak of 7 or more appears in roughly 80% of all runs. A streak of 6 appears in about 96% of runs. Our brains are wired to see patterns in randomness and flag them as suspicious, but long streaks are a mathematical certainty in large enough samples. The streak note tells you whether your run's longest streak is typical or on the shorter side, so you can calibrate your intuition.</p>
+  <p>The streak note will tell you after each run what the longest run of heads and longest run of tails was. It's counterintuitive, but with 100 fair coin tosses, a run of <strong>7 or more heads (or tails)</strong> occurs in about <strong>80% of runs</strong>. And a run of <strong>6 heads (or tails)</strong> happens in about <strong>96% of runs</strong>! This is because with enough samples, long runs are guaranteed to happen sometimes. Our brains like to recognize patterns in randomness and call out anomalies. Now you'll know whether your streaks are typical or on the short side.</p>
 
   <h2>Expected deviation: how far off 50/50 is normal?</h2>
-  <p>With 100 flips, the expected deviation from 50 heads follows a binomial distribution with standard deviation σ = √(100 × 0.5 × 0.5) = 5. That means: getting 45–55 heads is within 1 standard deviation (68% of runs), getting 40–60 heads is within 2 standard deviations (95% of runs), and getting outside 40–60 heads — say, 37 heads or 64 heads — happens only about 5% of the time and would be considered statistically notable. The summary line after each run tells you whether your result was "very close," "within normal range," or a "notable deviation."</p>
+  <p>For example, most runs with 50 heads on a fair coin (0.5 chance of heads) would have between <strong>45 and 55 heads</strong> (accounting for about <strong>68% of all runs</strong>), and <strong>40–60 heads</strong> would account for about <strong>95% of all runs</strong>. Few runs would have outside ranges (e.g., fewer than 37 or more than 64 heads), accounting for about <strong>5%</strong>. For this simulation, a result would be considered <strong>statistically significant</strong> if it was more than 5 heads away from the expected result of 50 heads. After each run, your result will be characterized as "within normal range," "not too bad (but worse than average)," or "remarkably bad."</p>
 
   <h2>Classroom uses</h2>
-  <p>Statistics teachers use this tool for several core lessons. For a Law of Large Numbers demo, have each student run 3–5 trials and record their heads counts — then aggregate the class totals and watch the percentage converge toward 50. For a Gambler's Fallacy lesson, have students predict the next flip after a long streak, then reveal that each flip is always exactly 50/50 regardless of history. For a standard deviation lesson, collect all students' heads counts and plot them — you'll get a nearly perfect bell curve centered on 50 with spread of about 5, without any simulation software required.</p>
+  <p>Statistics teachers use this program to give students many useful statistics ideas such as the <strong>Law of Large Numbers</strong>, <strong>Gambler's Fallacy</strong>, and <strong>standard deviation</strong>. For the Law of Large Numbers, have students run 3 or 4 trials. Record their head counts. Combine these totals for the class. Look at the percentage — it should get closer to <strong>50%</strong>. For Gambler's Fallacy, have students guess what the next coin toss will be given a long string of the same result. Emphasize that <strong>probability does not change</strong>. For standard deviation, graph all of the students' head counts. You will see an almost perfect <strong>bell curve</strong> with a spread of about 5. Want more flips? Try our <a href="/flip-a-coin-1000-times">1,000-flip simulator</a> or fewer with our <a href="/flip-a-coin-10-times">10-flip tool</a>.</p>
 </div>
 
 <div class="faq">
   <h2 class="faq-title">Frequently asked questions</h2>
 
-  <details class="faq-item">
-    <summary class="faq-q">How close to 50/50 should 100 coin flips be?</summary>
-    <div class="faq-a">With 100 fair coin flips, the standard deviation is about 5. Getting between 45 and 55 heads is the "normal" range — roughly 68% of all 100-flip runs land there. Getting exactly 50 heads happens about 8% of the time. Results outside the 40–60 range occur about 5% of the time and are statistically notable but not impossible.</div>
-  </details>
+  <div class="faq-item open">
+    <div class="faq-q"><span class="faq-q-text">How close to 50/50 should 100 coin flips be?</span><svg class="faq-chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+    <div class="faq-a"><p>With 100 fair coin flips, the <strong>standard deviation is about 5</strong>. Getting between <strong>45 and 55 heads</strong> is the "normal" range — roughly <strong>68% of all 100-flip runs</strong> land there. Getting exactly 50 heads happens about 8% of the time. Results outside the <strong>40–60 range</strong> occur about <strong>5% of the time</strong> and are statistically notable but not impossible.</p></div>
+  </div>
 
-  <details class="faq-item">
-    <summary class="faq-q">What is the longest streak you can expect in 100 flips?</summary>
-    <div class="faq-a">In 100 fair coin flips, a streak of 7 or more (all heads or all tails) is expected roughly 80% of the time. A streak of 6 appears in about 96% of runs. This surprises most people — our brains tend to see long streaks as suspicious, but they are completely normal in random sequences of this length.</div>
-  </details>
+  <div class="faq-item">
+    <div class="faq-q"><span class="faq-q-text">What is the longest streak you can expect in 100 flips?</span><svg class="faq-chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+    <div class="faq-a"><p>In 100 fair coin flips, a streak of <strong>7 or more</strong> (all heads or all tails) is expected roughly <strong>80% of the time</strong>. A streak of <strong>6</strong> appears in about <strong>96% of runs</strong>. This surprises most people — our brains tend to see long streaks as suspicious, but they are completely normal in random sequences of this length.</p></div>
+  </div>
 
-  <details class="faq-item">
-    <summary class="faq-q">What does the Law of Large Numbers mean for coin flips?</summary>
-    <div class="faq-a">The Law of Large Numbers states that as you increase the number of trials, the observed proportion converges toward the true probability. With 10 flips you might see 30% heads; with 100 flips you're much more likely to be near 50%; with 10,000 flips you'll be very close to exactly 50%. This tool's session stats panel shows cumulative results across runs, letting you watch convergence in real time.</div>
-  </details>
+  <div class="faq-item">
+    <div class="faq-q"><span class="faq-q-text">What does the Law of Large Numbers mean for coin flips?</span><svg class="faq-chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+    <div class="faq-a"><p>The <strong>Law of Large Numbers</strong> states that as you increase the number of trials, the observed proportion converges toward the true probability. With <strong>10 flips</strong> you might see 30% heads; with <strong>100 flips</strong> you're much more likely to be near 50%; with <strong>10,000 flips</strong> you'll be very close to exactly 50%. This tool's session stats panel shows cumulative results across runs, letting you watch convergence in real time.</p></div>
+  </div>
 
-  <details class="faq-item">
-    <summary class="faq-q">Is this coin flip truly random?</summary>
-    <div class="faq-a">This tool uses JavaScript's Math.random(), which is a pseudo-random number generator seeded by your browser's entropy source. It is not cryptographically secure, but it is more than sufficient for probability demonstrations, statistics homework, and classroom exercises. Each flip is an independent 50/50 event with no memory of previous results.</div>
-  </details>
+  <div class="faq-item">
+    <div class="faq-q"><span class="faq-q-text">Is this coin flip truly random?</span><svg class="faq-chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+    <div class="faq-a"><p>This tool uses JavaScript's <strong>Math.random()</strong>, which is a <strong>pseudo-random number generator</strong> seeded by your browser's entropy source. It is not cryptographically secure, but it is more than sufficient for probability demonstrations, <strong>statistics homework</strong>, and classroom exercises. Each flip is an <strong>independent 50/50 event</strong> with no memory of previous results.</p></div>
+  </div>
 
-  <details class="faq-item">
-    <summary class="faq-q">How do I flip a coin fewer times?</summary>
-    <div class="faq-a">For 10 flips at once with a coin-by-coin grid, try our <a href="/flip-a-coin-10-times">Flip a Coin 10 Times</a> tool. For a single interactive flip with running history and stats, use the <a href="/coin-flip">Coin Flip</a> tool. All tools are free and require no sign-up.</div>
-  </details>
+  <div class="faq-item">
+    <div class="faq-q"><span class="faq-q-text">How do I flip a coin fewer times?</span><svg class="faq-chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+    <div class="faq-a"><p>For 10 flips at once with a coin-by-coin grid, try our <a href="/flip-a-coin-10-times"><strong>Flip a Coin 10 Times</strong></a> tool. For a single interactive flip with running history and stats, use the <a href="/coin-flip"><strong>Coin Flip</strong></a> tool. All tools are <strong>free</strong> and require no sign-up.</p></div>
+  </div>
 </div>
 
 <div>
   <h2 class="section-title" style="margin-bottom:14px">Who uses this tool</h2>
   <div class="uc-grid">
-    <div class="uc"><div class="uc-title">Statistics students</div><div class="uc-body">See the Law of Large Numbers in action — run multiple trials and watch the cumulative heads percentage converge toward 50% as your sample size grows.</div></div>
-    <div class="uc"><div class="uc-title">Teachers</div><div class="uc-body">Quick classroom probability demo that needs no install and works on a projector. Pool student results in a shared spreadsheet to build a live bell curve in minutes.</div></div>
-    <div class="uc"><div class="uc-title">Researchers</div><div class="uc-body">Fast random sampling baseline for checking intuition about binary distributions before running more complex simulations or analyzes.</div></div>
-    <div class="uc"><div class="uc-title">Curious minds</div><div class="uc-body">Settle the question of how fair a coin really is — and find out whether a streak of 8 in a row is genuinely rare or just Tuesday in probability land.</div></div>
+    <div class="uc"><div class="uc-title">Statistics students</div><div class="uc-body">Observe the Law of Large Numbers in action as you see the cumulative percentage of heads approach 50% as you increase your sample size.</div></div>
+    <div class="uc"><div class="uc-title">Teachers</div><div class="uc-body">Deploy in seconds without any setup. Project it. Get individualized data and combine it with a shared spreadsheet. Watch the bell curve evolve.</div></div>
+    <div class="uc"><div class="uc-title">Researchers</div><div class="uc-body">See what happens when you feed a bunch of random binary events into a spreadsheet to ground your intuitions about probability and get a taste of what simulations will look like.</div></div>
+    <div class="uc"><div class="uc-title">Curious minds</div><div class="uc-body">See if a fair coin is actually fair, and what the chances are of an 8-in-a-row losing streak. (Hint: it's probably just a Tuesday)</div></div>
   </div>
 </div>
 
@@ -747,15 +747,6 @@ const WORDINEER_CF100 = (() => {
       if (e.code === 'Space' || e.code === 'Enter') { e.preventDefault(); runFlips(); }
     });
 
-    document.querySelectorAll('.faq-item summary').forEach(s => {
-      s.addEventListener('click', e => {
-        e.preventDefault();
-        const item = s.closest('.faq-item');
-        const wasOpen = item.hasAttribute('open');
-        document.querySelectorAll('.faq-item[open]').forEach(i => i.removeAttribute('open'));
-        if (!wasOpen) item.setAttribute('open', '');
-      });
-    });
   }
 
   return { init };
