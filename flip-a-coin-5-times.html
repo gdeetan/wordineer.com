@@ -1,4 +1,4 @@
-<!-- build: 2026-11-14T11:03:56Z -->
+<!-- build: 2026-12-14T04:58:09Z -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -433,45 +433,45 @@
 <!-- /SECTION:more_tools -->
 <div class="explainer">
   <h2>Why flip a coin 5 times?</h2>
-  <p>Five flips is one of the most useful small-sample probability experiments you can run. There are exactly 32 possible outcomes, each equally likely at 1/32, making the math clean and easy to verify by hand. The most common result is a 3/2 split — three heads and two tails, or two heads and three tails — each occurring about 31.25% of the time, which means combined they account for roughly 62.5% of all trials. Classroom teachers use 5-flip trials to introduce combinatorics and Pascal's triangle before scaling up to larger experiments. For quick decisions, a best-of-5 approach gives a decisive majority outcome without dragging out the process.</p>
+  <p>Five flips make for an excellent <strong>small sample size experiment</strong>. There are <strong>32 equally likely possibilities</strong>. The two most frequent outcomes, tails and heads each in a different quantity (three and two in some order), each occur <strong>31.25% of the time</strong>, accounting for a total of <strong>62.5% of possibilities</strong>. In other words, a <strong>three-to-two split</strong> in some order occurs 62.5% of the time. This problem can be computed by hand using <strong>combinatorics</strong> (and is a good reason to introduce it to students) since it lends itself well to computation using <strong>Pascal's triangle</strong>. Five's good for making decisions quickly too, since more often than not, it leads to an easy call.</p>
 
   <h2>Streak tracker and the Gambler's Fallacy</h2>
-  <p>After every flip, this tool calculates the longest consecutive heads streak and the longest consecutive tails streak in that run. When either streak reaches 5 — meaning all five flips landed the same way, a 1-in-32 event — a note appears reminding you of the Gambler's Fallacy. The Gambler's Fallacy is the common but mistaken belief that a long streak makes the opposite outcome "due." In reality, each flip is a completely independent 50/50 event. The coin has no memory of previous flips. A run of 5 heads does not increase the probability of tails on the next flip — it's still exactly 50%. Seeing this in a live tool makes the concept stick far better than reading about it.</p>
+  <p>Every time you flip the coin, the <strong>longest consecutive heads and tails streaks</strong> will be updated. If either of them reaches 5 (meaning that the last five times you flipped it resulted in the same thing — a <strong>1-in-32 chance</strong>!), a little note will remind you to watch out for the <strong>Gambler's Fallacy</strong>. This is the mistaken belief that after five (or any number of) heads, tails has to come up because the law of averages says it has to. <strong>The law of averages doesn't work this way!</strong> Each time you flip a coin, it is an <strong>independent 50/50 proposition</strong>. The coin doesn't "remember" the last few times it was flipped. It doesn't matter that tails came up the last five times: the next time you flip it, the chances remain <strong>50/50</strong>!</p>
 
   <h2>Classroom and probability uses</h2>
-  <p>Statistics teachers use repeated 5-flip trials to demonstrate binomial distributions in action. Because there are only 32 possible outcomes, students can map every result to Pascal's triangle row 5 and verify the theoretical probabilities against their experimental data. When the whole class pools their results, the combined percentage converges toward 50% — a live demonstration of the law of large numbers. The session stats panel accumulates totals across multiple runs so students can watch the percentage home in on 50% as the sample size grows. Copy-paste the sequence into a shared spreadsheet and each student contributes a row of real experimental data in seconds.</p>
+  <p>Since there are only <strong>32 possible outcomes</strong> for a 5-flip trial, which just happens to be the number of outcomes represented in <strong>row 5 of Pascal's triangle</strong>, this is handy! Students can play around with row 5 in order to verify for themselves that the experimental <strong>binomial probabilities</strong> for their class are very close to the exact row 5 binomial probabilities, and as you do more repeats they get arbitrarily close to <strong>0.5</strong>. Even better, students can peruse <strong>cumulative statistics</strong> to see how 0.5 is approached! Share your aggregate spreadsheet so that each of your students can see how you're doing! Try scaling up with our <a href="/flip-a-coin-10-times">10-flip tool</a> or our <a href="/flip-a-coin-100-times">100-flip simulator</a>.</p>
 
   <h2>How to copy and export results</h2>
-  <p>Click "Copy results" after any flip to copy the full sequence to your clipboard in a format ready to paste: for example, <em>5 flips: HHTTH — 3 heads, 2 tails</em>. Paste it into Google Sheets, Excel, a homework document, or a chat message. For multi-run analysis, the session totals panel at the bottom of the tool keeps a running count of all heads and tails across every flip in your current session, along with the overall percentage — no manual tallying needed.</p>
+  <p>For each set of results, you'll be able to see what the probabilities of all of your outcomes so far are, such as if you did 5 flips and it came up: <em>HHTTH</em> (meaning you got <strong>3 heads and 2 tails</strong>). You'll also be able to click a <strong>"Copy results"</strong> button after each set of flips, and this will put a copy of your results on the <strong>clipboard</strong> (meaning you can paste it into <strong>Google Sheets</strong>, Excel, a document, a chat, wherever). And if you're running more than one trial, I'll keep track of all of the results for each individual trial, including the <strong>cumulative total</strong> of heads and tails, as well as the <strong>cumulative probability percentage</strong>.</p>
 </div>
 
 <div class="faq">
   <h2 class="faq-title">Frequently asked questions</h2>
 
-  <details class="faq-item">
-    <summary class="faq-q">What does "flip a coin 5 times" show about probability?</summary>
-    <div class="faq-a">Flipping a coin 5 times is a compact probability demonstration. Each flip is an independent 50/50 event, so there are 32 possible outcomes in total — each with a 1/32 chance. The most common split is 3 heads / 2 tails or 2 heads / 3 tails, each occurring about 31.25% of the time. Run this tool repeatedly and watch the session percentage converge toward 50% as your sample size grows.</div>
-  </details>
+  <div class="faq-item open">
+    <div class="faq-q"><span class="faq-q-text">What does "flip a coin 5 times" show about probability?</span><svg class="faq-chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+    <div class="faq-a"><p>Flipping a coin 5 times is a compact probability demonstration. Each flip is an <strong>independent 50/50 event</strong>, so there are <strong>32 possible outcomes</strong> in total — each with a <strong>1/32 chance</strong>. The most common split is 3 heads / 2 tails or 2 heads / 3 tails, each occurring about <strong>31.25% of the time</strong>. Run this tool repeatedly and watch the session percentage converge toward <strong>50%</strong> as your sample size grows.</p></div>
+  </div>
 
-  <details class="faq-item">
-    <summary class="faq-q">What is the most common heads/tails split in 5 flips?</summary>
-    <div class="faq-a">The most common outcomes are a 3/2 split — either 3 heads and 2 tails, or 2 heads and 3 tails. Each of those splits happens about 31.25% of the time, so combined they account for roughly 62.5% of all 5-flip trials. An extreme result like all 5 heads or all 5 tails has only a 1-in-32 chance — rare, but entirely possible. Keep flipping and you'll eventually see it.</div>
-  </details>
+  <div class="faq-item">
+    <div class="faq-q"><span class="faq-q-text">What is the most common heads/tails split in 5 flips?</span><svg class="faq-chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+    <div class="faq-a"><p>The most common outcomes are a <strong>3/2 split</strong> — either 3 heads and 2 tails, or 2 heads and 3 tails. Each of those splits happens about <strong>31.25% of the time</strong>, so combined they account for roughly <strong>62.5% of all 5-flip trials</strong>. An extreme result like all 5 heads or all 5 tails has only a <strong>1-in-32 chance</strong> — rare, but entirely possible. Keep flipping and you'll eventually see it.</p></div>
+  </div>
 
-  <details class="faq-item">
-    <summary class="faq-q">What is the Gambler's Fallacy?</summary>
-    <div class="faq-a">The Gambler's Fallacy is the mistaken belief that past random events influence future ones. If you flip heads five times in a row, it can feel like tails is "due" — but each flip is completely independent. The coin has no memory. The probability of heads on the next flip is always exactly 50%, no matter what came before. This tool shows a reminder when a streak of 5 or more appears to illustrate this live.</div>
-  </details>
+  <div class="faq-item">
+    <div class="faq-q"><span class="faq-q-text">What is the Gambler's Fallacy?</span><svg class="faq-chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+    <div class="faq-a"><p>The <strong>Gambler's Fallacy</strong> is the mistaken belief that past random events influence future ones. If you flip heads five times in a row, it can feel like tails is "due" — but each flip is completely independent. <strong>The coin has no memory.</strong> The probability of heads on the next flip is always exactly <strong>50%</strong>, no matter what came before. This tool shows a reminder when a streak of <strong>5 or more</strong> appears to illustrate this live.</p></div>
+  </div>
 
-  <details class="faq-item">
-    <summary class="faq-q">Can I flip more than 5 times?</summary>
-    <div class="faq-a">Yes. For 10 flips at once, try our <a href="/flip-a-coin-10-times">Flip a Coin 10 Times</a> tool. For 100 flips with full statistics, use <a href="/flip-a-coin-100-times">Flip a Coin 100 Times</a>. All tools are free and require no sign-up.</div>
-  </details>
+  <div class="faq-item">
+    <div class="faq-q"><span class="faq-q-text">Can I flip more than 5 times?</span><svg class="faq-chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+    <div class="faq-a"><p>Yes. For <strong>10 flips</strong> at once, try our <a href="/flip-a-coin-10-times"><strong>Flip a Coin 10 Times</strong></a> tool. For <strong>100 flips</strong> with full statistics, use our <a href="/flip-a-coin-100-times"><strong>Flip a Coin 100 Times</strong></a> tool. All tools are <strong>free</strong> and require no sign-up.</p></div>
+  </div>
 
-  <details class="faq-item">
-    <summary class="faq-q">How do I export the results for my homework?</summary>
-    <div class="faq-a">After flipping, click "Copy results" to copy the full sequence (e.g. <em>5 flips: HHTTH — 3 heads, 2 tails</em>) to your clipboard. Paste it directly into a spreadsheet, document, or stats software. The session stats panel also shows cumulative totals across multiple runs so you can track your experiment without any manual counting.</div>
-  </details>
+  <div class="faq-item">
+    <div class="faq-q"><span class="faq-q-text">How do I export the results for my homework?</span><svg class="faq-chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+    <div class="faq-a"><p>After flipping, click <strong>"Copy results"</strong> to copy the full sequence (e.g. <em>5 flips: HHTTH — 3 heads, 2 tails</em>) to your clipboard. Paste it directly into <strong>Google Sheets</strong>, Excel, a homework document, or a chat. The <strong>session stats</strong> panel also shows cumulative totals across multiple runs so you can track your experiment without any manual counting.</p></div>
+  </div>
 </div>
 
 <div>
@@ -710,15 +710,6 @@ const WORDINEER_CF5 = (() => {
       if (e.code === 'Space' || e.code === 'Enter') { e.preventDefault(); flipAll(); }
     });
 
-    document.querySelectorAll('.faq-item summary').forEach(function(s) {
-      s.addEventListener('click', function(e) {
-        e.preventDefault();
-        const item = s.closest('.faq-item');
-        const wasOpen = item.hasAttribute('open');
-        document.querySelectorAll('.faq-item[open]').forEach(function(i) { i.removeAttribute('open'); });
-        if (!wasOpen) item.setAttribute('open', '');
-      });
-    });
   }
 
   return { init: init };
