@@ -1,4 +1,4 @@
-<!-- build: 2026-12-14T04:58:09Z -->
+<!-- build: 2026-12-14T05:06:22Z -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -450,27 +450,27 @@
 
   <div class="faq-item open">
     <div class="faq-q"><span class="faq-q-text">What does "flip a coin 5 times" show about probability?</span><svg class="faq-chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
-    <div class="faq-a"><p>Flipping a coin 5 times is a compact probability demonstration. Each flip is an <strong>independent 50/50 event</strong>, so there are <strong>32 possible outcomes</strong> in total — each with a <strong>1/32 chance</strong>. The most common split is 3 heads / 2 tails or 2 heads / 3 tails, each occurring about <strong>31.25% of the time</strong>. Run this tool repeatedly and watch the session percentage converge toward <strong>50%</strong> as your sample size grows.</p></div>
+    <div class="faq-a"><p>The simplest statistic is the <strong>binomial</strong> one. Consider flipping a coin 5 times. Each of these is a <strong>50/50 event</strong>. There are <strong>2⁵ = 32 possible outcomes</strong>, each with probability <strong>1/32</strong>. Looking at the number of ways of getting <strong>3 heads and 2 tails</strong> (say HTTTH) and dividing by the total gives about <strong>31.25%</strong>. The same applies to 2 heads and 3 tails. Look at the proportion and how it varies as you repeat the experiment — it should creep towards <strong>50%</strong> as the number of experiments increases. The chances of getting all 5 heads (HHHHH) or all 5 tails (TTTTT) are both <strong>1/32</strong> — an example of the <strong>independent events rule</strong>.</p></div>
   </div>
 
   <div class="faq-item">
     <div class="faq-q"><span class="faq-q-text">What is the most common heads/tails split in 5 flips?</span><svg class="faq-chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
-    <div class="faq-a"><p>The most common outcomes are a <strong>3/2 split</strong> — either 3 heads and 2 tails, or 2 heads and 3 tails. Each of those splits happens about <strong>31.25% of the time</strong>, so combined they account for roughly <strong>62.5% of all 5-flip trials</strong>. An extreme result like all 5 heads or all 5 tails has only a <strong>1-in-32 chance</strong> — rare, but entirely possible. Keep flipping and you'll eventually see it.</p></div>
+    <div class="faq-a"><p>The most likely outcomes are <strong>3 heads / 2 tails</strong> and <strong>2 heads / 3 tails</strong>, each occurring about <strong>31.25% of the time</strong> — meaning together they occur around <strong>62.5% of the time</strong>! Flipping 5 coins and getting all heads or all tails occurs only <strong>1 time in 32</strong>. However, this does happen!</p></div>
   </div>
 
   <div class="faq-item">
     <div class="faq-q"><span class="faq-q-text">What is the Gambler's Fallacy?</span><svg class="faq-chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
-    <div class="faq-a"><p>The <strong>Gambler's Fallacy</strong> is the mistaken belief that past random events influence future ones. If you flip heads five times in a row, it can feel like tails is "due" — but each flip is completely independent. <strong>The coin has no memory.</strong> The probability of heads on the next flip is always exactly <strong>50%</strong>, no matter what came before. This tool shows a reminder when a streak of <strong>5 or more</strong> appears to illustrate this live.</p></div>
+    <div class="faq-a"><p>Each coin flip is <strong>independent</strong>, meaning the result of the last flip does not affect the outcome of the next. So if heads comes up five times in a row, it does not mean that the sixth coin flip has to be tails. The probability of getting heads or tails on the next flip will still be <strong>50% for each</strong>. The <strong>Gambler's Fallacy</strong> is the belief that past random events affect future random events.</p></div>
   </div>
 
   <div class="faq-item">
     <div class="faq-q"><span class="faq-q-text">Can I flip more than 5 times?</span><svg class="faq-chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
-    <div class="faq-a"><p>Yes. For <strong>10 flips</strong> at once, try our <a href="/flip-a-coin-10-times"><strong>Flip a Coin 10 Times</strong></a> tool. For <strong>100 flips</strong> with full statistics, use our <a href="/flip-a-coin-100-times"><strong>Flip a Coin 100 Times</strong></a> tool. All tools are <strong>free</strong> and require no sign-up.</p></div>
+    <div class="faq-a"><p>Our statistics for <strong>100 coin flips</strong> can be found on our dedicated <a href="/flip-a-coin-100-times"><strong>100 coin flip tool</strong></a>. If you want to simulate just <strong>10 coin flips</strong>, our <a href="/flip-a-coin-10-times"><strong>10 coin flip tool</strong></a> does just that. Both of these tools require <strong>no registration</strong> or accounts to use.</p></div>
   </div>
 
   <div class="faq-item">
     <div class="faq-q"><span class="faq-q-text">How do I export the results for my homework?</span><svg class="faq-chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
-    <div class="faq-a"><p>After flipping, click <strong>"Copy results"</strong> to copy the full sequence (e.g. <em>5 flips: HHTTH — 3 heads, 2 tails</em>) to your clipboard. Paste it directly into <strong>Google Sheets</strong>, Excel, a homework document, or a chat. The <strong>session stats</strong> panel also shows cumulative totals across multiple runs so you can track your experiment without any manual counting.</p></div>
+    <div class="faq-a"><p>When you're finished flipping, click the <strong>"Copy results"</strong> button to copy the results (i.e., <em>HHTTH</em> for 5 flips = 3 heads, 2 tails) and paste them directly into <strong>Excel</strong>, <strong>Google Sheets</strong>, a chat, or your homework document. You can also see <strong>cumulative statistics</strong> about your flipping session below the result area.</p></div>
   </div>
 </div>
 
