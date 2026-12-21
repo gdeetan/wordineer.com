@@ -1,4 +1,4 @@
-<!-- build: 2026-12-21T10:39:28Z -->
+<!-- build: 2026-12-21T10:47:34Z -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -549,15 +549,7 @@
   </div>
 </div>
 
-<div class="section">
-  <h2 class="section-title" style="margin-bottom:14px">Who is Wordineer?</h2>
-  <div class="uc-grid">
-    <div class="uc"><div class="uc-title">Game hosts</div><div class="uc-body">Generate drawable words quickly for parties, classrooms, team nights, and family games.</div></div>
-    <div class="uc"><div class="uc-title">Teachers</div><div class="uc-body">Use easy categories for vocabulary warmups, indoor recess, holiday activities, and classroom rewards.</div></div>
-    <div class="uc"><div class="uc-title">Families</div><div class="uc-body">Set a timer, hide the words, and play a quick drawing game without setup or sign-up.</div></div>
-    <div class="uc"><div class="uc-title">Word lovers</div><div class="uc-body">Wordineer builds free, fast word tools with simple controls and clean results.</div></div>
-  </div>
-</div>
+
 
 
 </div>
@@ -726,7 +718,6 @@
     if(segBtn){const control=segBtn.closest('[data-control]').dataset.control,value=segBtn.dataset.value;if(control==='count')setCount(value);if(control==='difficulty'){state.difficulty=value;state.seen.clear();}if(control==='timer')setTimer(Number(value));if(control!=='count')setSeg(control,value);if(control!=='timer')generate();return}
     const save=e.target.closest('[data-save]');if(save){const word=save.dataset.save;if(state.saved.includes(word))state.saved=state.saved.filter(item=>item!==word);else state.saved.push(word);renderSaved();renderWords();return}
     const remove=e.target.closest('[data-remove]');if(remove){state.saved=state.saved.filter(item=>item!==remove.dataset.remove);renderSaved();renderWords();return}
-    const faq=e.target.closest('.faq-q');if(faq)faq.closest('.faq-item').classList.toggle('open');
   });
   picCountInput.addEventListener('input',e=>{const v=parseInt(e.target.value);const invalid=isNaN(v)||v<1||v>50;picCountError.style.display=invalid?'block':'none';picCountInput.style.borderColor=invalid?'#E24B4A':'';if(!invalid){state.count=v;generate()}});
   picCountInput.addEventListener('change',()=>picValidateCount());
